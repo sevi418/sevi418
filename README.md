@@ -24,11 +24,11 @@ Embracing new freedom to create
   
 #### 👷 What I'm currently working on
 
-- [sevi418/miniflux-js](https://github.com/sevi418/miniflux-js) - Unofficial JavaScript SDK for Miniflux. (3 weeks ago)
+- [sevi418/miniflux-js](https://github.com/sevi418/miniflux-js) - Unofficial JavaScript SDK for Miniflux. (4 weeks ago)
 - [sevi418/fish-french-greeting](https://github.com/sevi418/fish-french-greeting) - Greets user with French word of the day from Transparent Language API and random kaomoji. (3 months ago)
 - [sevi418/my-query](https://github.com/sevi418/my-query) -  (5 months ago)
 - [sevi418/calendar-heatmap](https://github.com/sevi418/calendar-heatmap) -  (5 months ago)
-- [cosmoart/Freesets](https://github.com/cosmoart/Freesets) - 📋Collection of free resources like icons, images, illustrations, components, libraries and more! (9 months ago)
+- [cosmoart/Freesets](https://github.com/cosmoart/Freesets) - 📋Collection of free resources like icons, images, illustrations, components, libraries and more! (10 months ago)
   <br>
   
 #### 🌱 My latest projects
@@ -43,7 +43,7 @@ Embracing new freedom to create
 #### 🔭 Latest releases I've contributed to
 
 
-- [sevi418/miniflux-js](https://github.com/sevi418/miniflux-js) ([v0.1.1](https://github.com/sevi418/miniflux-js/releases/tag/v0.1.1), 3 weeks ago) - Unofficial JavaScript SDK for Miniflux.
+- [sevi418/miniflux-js](https://github.com/sevi418/miniflux-js) ([v0.1.1](https://github.com/sevi418/miniflux-js/releases/tag/v0.1.1), 4 weeks ago) - Unofficial JavaScript SDK for Miniflux.
 
 </details>
 
