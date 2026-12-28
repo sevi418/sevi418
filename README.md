@@ -53,11 +53,11 @@ Embracing new freedom to create
   <br/>
 
 
+- [我在看什么 · 2026年4月 - 2026年12月](https://sevic.me/2026-12-28-reading) (today)
 - [PTE Core CLB8 个人备考经验总结](https://sevic.me/2026-10-24-pte) (2 months ago)
 - [浅尝即止的设计学习](https://sevic.me/2026-03-21) (9 months ago)
 - [我在看什么 · 2025年3月 - 2026年3月](https://sevic.me/2026-03-20-reading) (9 months ago)
 - [在DuckDuckGo和Google搜索结果中屏蔽CSDN](https://sevic.me/2025-04-08) (2 years ago)
-- [我在看什么 · 2024年3月 - 2025年3月](https://sevic.me/2025-03-22-reading) (2 years ago)
 </details>
 
 
